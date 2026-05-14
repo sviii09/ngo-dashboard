@@ -6,17 +6,27 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+let submissions = [];
+
 app.get("/", (req, res) => {
   res.send("Backend is running");
 });
 
 app.post("/submit", (req, res) => {
 
-  console.log(req.body);
+  submissions.push(req.body);
+
+  console.log(submissions);
 
   res.json({
     message: "Data received successfully",
   });
+
+});
+
+app.get("/submissions", (req, res) => {
+
+  res.json(submissions);
 
 });
 

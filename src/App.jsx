@@ -1,32 +1,44 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+      import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from "./pages/Home";
-import WorkerDashboard from "./pages/WorkerDashboard";
-import AdminDashboard from "./pages/AdminDashboard";
+      import Home from "./pages/Home";
+      import Signup from "./pages/Signup";
+      import Login from "./pages/Login";
 
-function App() {
-  return (
-    <BrowserRouter>
-      <Routes>
+      import WorkerDashboard from "./pages/WorkerDashboard";
+      import AdminDashboard from "./pages/AdminDashboard";
 
-        <Route
-          path="/"
-          element={<Home />}
-        />
+      function App() {
+        return (
+          <BrowserRouter>
+            <Routes>
+              <Route
+    path="/signup"
+    element={<Signup />}
+  />
 
-        <Route
-          path="/worker"
-          element={<WorkerDashboard />}
-        />
+              <Route
+        path="/login"
+        element={<Login />}
+      />
 
-        <Route
-          path="/admin"
-          element={<AdminDashboard />}
-        />
+              <Route
+                path="/"
+                element={<Home />}
+              />
 
-      </Routes>
-    </BrowserRouter>
-  );
-}
+              <Route
+                path="/worker"
+                element={<WorkerDashboard />}
+              />
 
-export default App;
+              <Route
+                path="/admin"
+                element={<AdminDashboard />}
+              />
+
+            </Routes>
+          </BrowserRouter>
+        );
+      }
+
+      export default App;
