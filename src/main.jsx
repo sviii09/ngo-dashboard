@@ -4,6 +4,7 @@ import ReactDOM from 'react-dom/client';
 import App from './App';
 
 import '@mantine/core/styles.css';
+import "leaflet/dist/leaflet.css";
 
 import { MantineProvider } from '@mantine/core';
 

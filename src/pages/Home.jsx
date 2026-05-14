@@ -8,18 +8,91 @@ import {
   Title,
 } from "@mantine/core";
 
+import {
+  MapPinned,
+  BarChart3,
+  Brain,
+} from "lucide-react";
+
+import TelanganaMap from "../components/TelanganaMap";
+
 import { Link } from "react-router-dom";
 
 function Home() {
   return (
     <Container size="lg" py={60}>
 
+      <Group
+        justify="space-between"
+        mb={60}
+      >
+
+        <Title order={3}>
+          Telangana NGO Board
+        </Title>
+
+        <Group>
+
+          <Text
+            component={Link}
+            to="/"
+            style={{
+              cursor: "pointer",
+              textDecoration: "none",
+              color: "inherit",
+            }}
+          >
+            Home
+          </Text>
+
+          <Text
+            component={Link}
+            to="/ngos"
+            style={{
+              cursor: "pointer",
+              textDecoration: "none",
+              color: "inherit",
+            }}
+          >
+            NGOs
+          </Text>
+
+          <Text
+            component="a"
+            href="#about"
+            style={{ cursor: "pointer" }}
+          >
+            About
+          </Text>
+
+          <Button
+            component={Link}
+            to="/signup"
+            variant="outline"
+            size="sm"
+          >
+            Signup
+          </Button>
+
+          <Button
+            component={Link}
+            to="/login"
+            size="sm"
+          >
+            Login
+          </Button>
+
+        </Group>
+
+      </Group>
+
       <Title
         order={1}
         ta="center"
         mb="md"
       >
-        NGO Field Data Collection Dashboard
+        Empowering Telangana NGOs
+        Through Intelligent Field Analytics
       </Title>
 
       <Text
@@ -59,7 +132,16 @@ function Home() {
         <Grid.Col span={4}>
           <Card shadow="md" padding="xl" radius="md">
 
-            <Title order={3} mb="sm">
+            <MapPinned
+              size={40}
+              color="teal"
+            />
+
+            <Title
+              order={3}
+              mb="sm"
+              mt="md"
+            >
               Field Data Collection
             </Title>
 
@@ -75,7 +157,16 @@ function Home() {
         <Grid.Col span={4}>
           <Card shadow="md" padding="xl" radius="md">
 
-            <Title order={3} mb="sm">
+            <BarChart3
+              size={40}
+              color="teal"
+            />
+
+            <Title
+              order={3}
+              mb="sm"
+              mt="md"
+            >
               Analytics Dashboard
             </Title>
 
@@ -91,7 +182,16 @@ function Home() {
         <Grid.Col span={4}>
           <Card shadow="md" padding="xl" radius="md">
 
-            <Title order={3} mb="sm">
+            <Brain
+              size={40}
+              color="teal"
+            />
+
+            <Title
+              order={3}
+              mb="sm"
+              mt="md"
+            >
               AI Insights
             </Title>
 
@@ -105,6 +205,16 @@ function Home() {
         </Grid.Col>
 
       </Grid>
+
+      <Title
+        order={2}
+        mt={80}
+        mb="lg"
+      >
+        Telangana District Intelligence
+      </Title>
+
+      <TelanganaMap />
 
     </Container>
   );

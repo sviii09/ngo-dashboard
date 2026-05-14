@@ -1,0 +1,600 @@
+{
+  "private_ccis": [
+    {
+      "serial_number": 1,
+      "name": "Bethel Gospel Church for Girls",
+      "girls": 45,
+      "boys": 0,
+      "address": "H.No:2-3-691/B/3, Annapurna Nagar, Amberpet, Hyderabad-13",
+      "contact": "9394825455"
+    },
+    {
+      "serial_number": 2,
+      "name": "Sree Educational Society for boys",
+      "girls": 0,
+      "boys": 44,
+      "address": "H.No.22-6-359/360, Govt.Upper Primary School, Urdu Medium Bazar - E- Noorul Umra Darushifa, Hyderabad",
+      "contact": "9985704234"
+    },
+    {
+      "serial_number": 3,
+      "name": "APMWS Home for Girls",
+      "girls": 106,
+      "boys": 0,
+      "address": "Govt High school, Falaknama, Hyderabad",
+      "contact": "9063432877"
+    },
+    {
+      "serial_number": 4,
+      "name": "Guild of service seva Samajam for Girls",
+      "girls": 44,
+      "boys": 0,
+      "address": "Balika Nilayam, 10-3-561/3, Vijaya Nagar Colony, Hyderabad-57",
+      "contact": "9959411164"
+    },
+    {
+      "serial_number": 5,
+      "name": "APSA for Girls",
+      "girls": 110,
+      "boys": 0,
+      "address": "H.No:15-7*137/A, Govt.Primary School, Kolsavadi, Chudibazar, Nampally, Hyderabad",
+      "contact": "94400504485"
+    },
+    {
+      "serial_number": 6,
+      "name": "Assosiation for Rural and Urban Needy(ARUN) Boys",
+      "girls": 0,
+      "boys": 98,
+      "address": "ARUN URH, Govt.High School, Vijaya Nagar Colony, Asif Nagar, Hyderabad",
+      "contact": "98669338856"
+    },
+    {
+      "serial_number": 7,
+      "name": "ASRITHA for Girls Home",
+      "girls": 112,
+      "boys": 0,
+      "address": "Govt Primary school, Yousuf Bazar, Dharu shifa ground, Sultanpura Doodhbowli Hyderabad",
+      "contact": "9705925611"
+    },
+    {
+      "serial_number": 8,
+      "name": "kasturi bai Mahila Mandali for Boys",
+      "girls": 0,
+      "boys": 13,
+      "address": "Moosaram Bagh, Opp more supermarket, Near Arora PG College",
+      "contact": "9849728979"
+    },
+    {
+      "serial_number": 9,
+      "name": "The Hyd Children Aid Society for Girls",
+      "girls": 186,
+      "boys": 0,
+      "address": "H.No:9-4-78/79, Nanal Nagar, Mehdipatnam",
+      "contact": "9866365761"
+    },
+    {
+      "serial_number": 10,
+      "name": "Cherish for Boys",
+      "girls": 0,
+      "boys": 16,
+      "address": "D.No:13-6-462-1-26, Bagavandas Bay, Karwan, Hyderabad-05",
+      "contact": null
+    },
+    {
+      "serial_number": 11,
+      "name": "APMWS Home for Boy's",
+      "girls": 0,
+      "boys": 33,
+      "address": "Govt High school, Falaknama, Janganmet, Hyderabad",
+      "contact": "9063432877"
+    },
+    {
+      "serial_number": 12,
+      "name": "BASS For Boys",
+      "girls": 0,
+      "boys": 25,
+      "address": "Osman Gunj, Hyderabad",
+      "contact": "9848083376"
+    },
+    {
+      "serial_number": 13,
+      "name": "Amma Foundation for Boys",
+      "girls": 0,
+      "boys": 32,
+      "address": "Saidabad Colony, Hyderabad",
+      "contact": "9646576070"
+    },
+    {
+      "serial_number": 14,
+      "name": "Don Bosco Navajeevan for Boys",
+      "girls": 0,
+      "boys": 47,
+      "address": "Nampally, Hyderabad",
+      "contact": "9440042925"
+    },
+    {
+      "serial_number": 15,
+      "name": "Mamidipudi Venkata Rangaiya Foundation for Girls",
+      "girls": 97,
+      "boys": 0,
+      "address": "18-9-283 Chandrayangutta Near Police Station Hyderabad",
+      "contact": "8897474379"
+    },
+    {
+      "serial_number": 16,
+      "name": "Vaidehi Sevasamithi for Girls",
+      "girls": 89,
+      "boys": 0,
+      "address": "H.No:17-1-473/V/3, Vaidehi Ashram, Behind Sri Saraswathi Shishu Mandhir High School, Krishna Nagar, Saidabad, Hyd-59",
+      "contact": "9866181573"
+    },
+    {
+      "serial_number": 17,
+      "name": "Karuna Sree Seva Samithi for Boys",
+      "girls": 0,
+      "boys": 45,
+      "address": "Champapet, Saidabad, Hyderabad",
+      "contact": "9441144055"
+    },
+    {
+      "serial_number": 18,
+      "name": "Faith Foundation for Girls",
+      "girls": 105,
+      "boys": 0,
+      "address": "Saibabad, Champapet Hyderabad",
+      "contact": "9052577778"
+    },
+    {
+      "serial_number": 19,
+      "name": "Power Organization for Boys",
+      "girls": 0,
+      "boys": 102,
+      "address": "Bhadurpura, Charminar Hyderabad",
+      "contact": "9963798585"
+    },
+    {
+      "serial_number": 20,
+      "name": "Divya jyothi Foundation for Boys",
+      "girls": 0,
+      "boys": 25,
+      "address": "Singareni Colony, Saibabad Hyderabad",
+      "contact": "7981575624"
+    },
+    {
+      "serial_number": 21,
+      "name": "Action for Child for Girls",
+      "girls": 98,
+      "boys": 0,
+      "address": "D.No.1-6-220/1, Ramnagar, Musheerabad, Hyderabad-500020",
+      "contact": "7013079301"
+    },
+    {
+      "serial_number": 22,
+      "name": "Society for solidarity and reconstruction Development for Girls",
+      "girls": 80,
+      "boys": 0,
+      "address": "Govt High school, Ameerpet Hyderabad",
+      "contact": "9948930990"
+    },
+    {
+      "serial_number": 23,
+      "name": "Sannihita Home for Boys",
+      "girls": 0,
+      "boys": 93,
+      "address": "Sharadha Nivas, Trishul Park High school, Bolarum, Nr PS secundarabad",
+      "contact": "8790063904"
+    },
+    {
+      "serial_number": 24,
+      "name": "LSN Foundation For Boys",
+      "girls": 0,
+      "boys": 58,
+      "address": "H.no 7-2-165, ashok nagar, pot market monda market Secundarabad-500003",
+      "contact": "9246583844"
+    },
+    {
+      "serial_number": 25,
+      "name": "St Josephs Orphanage for Girls",
+      "girls": 13,
+      "boys": 0,
+      "address": "St.Ann's Convent, Sarojini Devi Road, Sec-bad",
+      "contact": "7730992177"
+    },
+    {
+      "serial_number": 26,
+      "name": "Indian Cristian Homes",
+      "girls": 58,
+      "boys": 18,
+      "address": "Road No 01, House No:17, Prashasan nagar, Jubilee Hills, Hyderabad- A.P- 033",
+      "contact": "7730043851"
+    },
+    {
+      "serial_number": 27,
+      "name": "Don Bosco Navajeevan for Boys",
+      "girls": 0,
+      "boys": 30,
+      "address": "Namapally, Hyderabad",
+      "contact": "9440042925"
+    },
+    {
+      "serial_number": 28,
+      "name": "Assosiation for Rural and Urban Needy(ARUN)Boys, Audaiahnagar",
+      "girls": 112,
+      "boys": 0,
+      "address": "Govt. Primary School, Audaiahnagar, City light Hotel Opp. Firstlane, Hyderabad",
+      "contact": null
+    },
+    {
+      "serial_number": 29,
+      "name": "Manchi kalalu Organization for Boys",
+      "girls": 0,
+      "boys": 36,
+      "address": "H.No:3-41-112, Plot No: 14/7, Shivarun Colony, West Maredpally, Sec-bad-26",
+      "contact": "98482119992"
+    },
+    {
+      "serial_number": 30,
+      "name": "Sannihita Home for Girls",
+      "girls": 50,
+      "boys": 0,
+      "address": "Dr no: 2-4-883, Vidya Nivas, GPS, Maclodguda Secunderabad",
+      "contact": "8790063904"
+    },
+    {
+      "serial_number": 31,
+      "name": "Prem Nivas Society for Girls",
+      "girls": 36,
+      "boys": 0,
+      "address": "H.No:12-7-2/35, Mettuguda, Sec-bad",
+      "contact": "9000176867"
+    },
+    {
+      "serial_number": 32,
+      "name": "Balatejassu for Boys",
+      "girls": 0,
+      "boys": 44,
+      "address": "H.No:10-1-612/1, West Maredpally, Sec-bad-26",
+      "contact": "9980636492"
+    },
+    {
+      "serial_number": 33,
+      "name": "Aashray Foundation for Boys",
+      "girls": 0,
+      "boys": 32,
+      "address": "C/O Madhavi latha, H.No:12-1-414/A, Gaddi School, Lalapet, Sec-bad-62",
+      "contact": "9000495026"
+    },
+    {
+      "serial_number": 34,
+      "name": "Chaitanya Mahila Mandali for Girls",
+      "girls": 39,
+      "boys": 0,
+      "address": "11-12-1557/4, Behind Arts College Railway Station, Boudha Nagar, Seethafal Mandi Post, Sec-Bad-61",
+      "contact": "9908582655"
+    },
+    {
+      "serial_number": 35,
+      "name": "Spurthi for Boys",
+      "girls": 0,
+      "boys": 57,
+      "address": "Govt.Elementry Primary School, TRT 291, Qutro Labour Colony, Vidya Nagar, Opp.Railway Station",
+      "contact": "9866703379"
+    },
+    {
+      "serial_number": 36,
+      "name": "Tabitha Women and Child service Ashram for Girls",
+      "girls": 6,
+      "boys": 0,
+      "address": "182-RT, LIGH Colony, Lalapet, Sec-bad-17",
+      "contact": "9440569641"
+    },
+    {
+      "serial_number": 37,
+      "name": "Capbowl organization for Boy's",
+      "girls": 0,
+      "boys": 10,
+      "address": "H.No:12-1-1450/1, Shanthi Nagar, North Lalaguda, Sec-bad",
+      "contact": "9246195607"
+    },
+    {
+      "serial_number": 38,
+      "name": "Capbowl organization for Girl's",
+      "girls": 30,
+      "boys": 0,
+      "address": "H.No:12-1-1450, Shanthi Nagar, North Lalaguda, Sec-bad",
+      "contact": "9246195607"
+    },
+    {
+      "serial_number": 39,
+      "name": "Auxilium Navajeevan society",
+      "girls": 53,
+      "boys": 0,
+      "address": "padmarao nagar Ph 040, secunderabad",
+      "contact": "9441263023"
+    },
+    {
+      "serial_number": 40,
+      "name": "Missionries of Charity",
+      "girls": 26,
+      "boys": 0,
+      "address": "Sec bad, Clock tower",
+      "contact": "040-27700927"
+    },
+    {
+      "serial_number": 41,
+      "name": "Ashritha home for boys",
+      "girls": 0,
+      "boys": 54,
+      "address": "Govt High School, Munda Market, Nala Nagar, Sec bad",
+      "contact": "9705925611"
+    },
+    {
+      "serial_number": 42,
+      "name": "Assosiation for Rural and Urban Needy(ARUN) Boys",
+      "girls": 0,
+      "boys": 112,
+      "address": "GOVT SCHOOL PREMISES, MUSHEERABAD, Secunderabad",
+      "contact": "98669338856"
+    },
+    {
+      "serial_number": 43,
+      "name": "Balatejassu Home for Girls",
+      "girls": 94,
+      "boys": 0,
+      "address": "H.No:10-1-612/1, West Maredpally, Sec-bad-26",
+      "contact": "9980636492"
+    },
+    {
+      "serial_number": 44,
+      "name": "Eleen Home",
+      "girls": 0,
+      "boys": 0,
+      "address": "10-2-318. Saikrupa Avanthi Apartments. Flat 204. Road 6. Street 4. West MArredpally. Secunderabad 500026",
+      "contact": "8885264562"
+    },
+    {
+      "serial_number": 45,
+      "name": "Asha Kiran for Girls",
+      "girls": 30,
+      "boys": 0,
+      "address": "H.No. 12-1-334/17/2. Lalapet. Secunderabad. 500017",
+      "contact": "9440157656"
+    },
+    {
+      "serial_number": 46,
+      "name": "Freedom Foundation (Both)",
+      "girls": 13,
+      "boys": 12,
+      "address": "145 sardarpatelcolony Trimulgherry Secunderabada 500015",
+      "contact": "7013544246"
+    },
+    {
+      "serial_number": 47,
+      "name": "THARA for Boys",
+      "girls": 0,
+      "boys": 110,
+      "address": "168, OLD AIRPORT ROAD, NEW BOWENPALLY, SECUNDERABAD-500011",
+      "contact": "9177776959"
+    },
+    {
+      "serial_number": 48,
+      "name": "Swayamkrushi for Girls",
+      "girls": 13,
+      "boys": 0,
+      "address": "17 Sri Malani Housing Cooperative Society Indian Airlines Colony, Trimulgherry Secunderabad 500 015",
+      "contact": "9704245454"
+    },
+    {
+      "serial_number": 49,
+      "name": "Servy Needy Voluntery Organization for Boy’s",
+      "girls": 0,
+      "boys": 13,
+      "address": "Plot No.66, Gruha Lakshmi Colony, Near MLA sai Anna Office, Karkhana, Secunderabad-15",
+      "contact": "9550335994"
+    },
+    {
+      "serial_number": 50,
+      "name": "Servy Needy Voluntery Organization for Girl’s",
+      "girls": 13,
+      "boys": null,
+      "address": "plot no 9 , priya colony kakaguda, Kharkhana, Secunderabad",
+      "contact": "9550335994"
+    },
+    {
+      "serial_number": 51,
+      "name": "Ashritha home for boys",
+      "girls": 0,
+      "boys": 26,
+      "address": "Bible House, Secunderabad",
+      "contact": "9705925611"
+    },
+    {
+      "serial_number": 52,
+      "name": "Arun Home for Girl’s",
+      "girls": 84,
+      "boys": 0,
+      "address": "12-14-177, ariyavatika colony Govt primary school Vinobha nagar beside HDFC lane, Lalapet, Secunderabad",
+      "contact": "9542495579"
+    },
+    {
+      "serial_number": 53,
+      "name": "Sannihita Home for Women & Girl society",
+      "girls": 75,
+      "boys": 0,
+      "address": "Tukaram Gate, Chilkalguda-2, Sec-bad",
+      "contact": "8790063904"
+    },
+    {
+      "serial_number": 54,
+      "name": "Sannihita Home for Girl’s",
+      "girls": 75,
+      "boys": 0,
+      "address": "Parklane, Secunderabad",
+      "contact": "8790063904"
+    },
+    {
+      "serial_number": 55,
+      "name": "Assosiation for Rural and Urban Needy(ARUN) Girls Medibavi",
+      "girls": 106,
+      "boys": 0,
+      "address": "Medibavi, Sitafal mandi, Secunderabad",
+      "contact": "98669338856"
+    },
+    {
+      "serial_number": 56,
+      "name": "SOFKIN (Support Organization for Kids in Need) for Girls",
+      "girls": 22,
+      "boys": 0,
+      "address": "plot no 91, teachers colony, trimulgherry secunderabad 500017",
+      "contact": "8106125798"
+    },
+    {
+      "serial_number": 57,
+      "name": "SOFKIN (Support Organization for Kids in Need) for Boys",
+      "girls": 0,
+      "boys": 22,
+      "address": "plot no 91/1, teachers colony, trimulgherry secunderabad 500017",
+      "contact": "8106125798"
+    },
+    {
+      "serial_number": 58,
+      "name": "Kamalamma Seva Samithi for Boys",
+      "girls": 13,
+      "boys": 0,
+      "address": "Hno.10-5-614, Tirumal Gate, North Lalaguda, Secunderabad-500017",
+      "contact": "9030737482"
+    },
+    {
+      "serial_number": 59,
+      "name": "Darul Yathama Hyderabad Deccan for Boys",
+      "girls": 0,
+      "boys": 27,
+      "address": "Hno.22-2-780, Noor Khan Bazar, Hyderabad – 500024",
+      "contact": "8096778963"
+    },
+    {
+      "serial_number": 60,
+      "name": "Darul Yathama Hyderabad Deccan for Girls",
+      "girls": 16,
+      "boys": 0,
+      "address": "Hno.22-2-780/1, Noor Khan Bazar, Hyderabad – 500024",
+      "contact": "8096778963"
+    },
+    {
+      "serial_number": 61,
+      "name": "Zehra Boys Home",
+      "girls": 0,
+      "boys": 33,
+      "address": "Hno.22-8-358, Darulshifa, Hyderabad - 500024",
+      "contact": "9908623834"
+    },
+    {
+      "serial_number": 62,
+      "name": "AMMANI FOUNDATION Manava Seva Madhava Seva",
+      "girls": 10,
+      "boys": 2,
+      "address": "Basheerbagh, Hyderabad - 500000",
+      "contact": "9398444410,9100563300"
+    }
+  ],
+  "government_ccis": [
+    {
+      "serial_number": 1,
+      "name": "Sishuvihar (0-6 Yrs)",
+      "girls": 146,
+      "boys": 86,
+      "address": "Hno.8-3-222, Vengalraonagar, Near Sarathi Studio, Ameerpet, Hyderabad-500038",
+      "contact_person": "Smt.Srujani",
+      "contact": "9000528089"
+    },
+    {
+      "serial_number": 2,
+      "name": "SC- I Children Home for Girls",
+      "girls": 65,
+      "boys": 0,
+      "address": "Hno.8-3-222, Vengalraonagar, Near Sarathi Studio, Ameerpet, Hyderabad-500038",
+      "contact_person": "Smt.Safia Khan",
+      "contact": "9959419212"
+    },
+    {
+      "serial_number": 3,
+      "name": "SC- II Children Home for Girls",
+      "girls": 65,
+      "boys": 0,
+      "address": "Hno.8-3-222, Vengalraonagar, Near Sarathi Studio, Ameerpet, Hyderabad-500038",
+      "contact_person": "Smt.Vijayakumari",
+      "contact": "8966342134"
+    },
+    {
+      "serial_number": 4,
+      "name": "Rescue Home",
+      "girls": 3,
+      "boys": 0,
+      "address": "Flat No.67, Near SSD, Grammar School Lane, Allwyn Pipe Line Road, Sainagar, Medchal Dist",
+      "contact_person": "Smt.Phaniraj Kumari",
+      "contact": "8142054757"
+    },
+    {
+      "serial_number": 5,
+      "name": "Juvenile Welfare Children Homes for Girls",
+      "girls": 44,
+      "boys": 0,
+      "address": "Nimboliadda, Near Chadergatt, Near traffic Police Station, Kachiguda, Hyderabad",
+      "contact_person": "Smt.Lalitha Kumari",
+      "contact": "9441822899"
+    },
+    {
+      "serial_number": 6,
+      "name": "Juvenile Welfare Observation Home for Girls",
+      "girls": 0,
+      "boys": 0,
+      "address": "Nimboliadda, Near Chadergatt, Near traffic Police Station, Kachiguda, Hyderabad",
+      "contact_person": "Smt.Lalitha Kumari",
+      "contact": "9441822899"
+    },
+    {
+      "serial_number": 7,
+      "name": "Juvenile Welfare Special Home for Girls",
+      "girls": 0,
+      "boys": 0,
+      "address": "Nimboliadda, Near Chadergatt, Near traffic Police Station, Kachiguda, Hyderabad",
+      "contact_person": "Smt.Lalitha Kumari",
+      "contact": "9441822899"
+    },
+    {
+      "serial_number": 8,
+      "name": "Juvenile Welfare Children Homes for Boys",
+      "girls": 0,
+      "boys": 123,
+      "address": "Saidabad, Near Police Station, Opp.Sitarama Temple, Beside: Juvenile Welfare State Office, Hyderabad",
+      "contact_person": "Sri.Anand",
+      "contact": "9948858408"
+    },
+    {
+      "serial_number": 9,
+      "name": "Juvenile Welfare Observation Home for Boys",
+      "girls": 0,
+      "boys": 25,
+      "address": "Saidabad, Near Police Station, Opp.Sitarama Temple, Beside: Juvenile Welfare State Office, Hyderabad",
+      "contact_person": "Sri.Neelakantam",
+      "contact": "9441205644"
+    },
+    {
+      "serial_number": 10,
+      "name": "Juvenile Welfare Special Home for Boys",
+      "girls": 0,
+      "boys": 16,
+      "address": "Saidabad, Near Police Station, Opp.Sitarama Temple, Beside: Juvenile Welfare State Office, Hyderabad",
+      "contact_person": "Smt.Sukumari",
+      "contact": "9440487899"
+    }
+  ],
+  "totals": {
+    "private_girls": 1961,
+    "private_boys": 1367,
+    "private_total": 3328,
+    "government_girls": 323,
+    "government_boys": 250,
+    "government_total": 573
+  }
+}

@@ -1,44 +1,53 @@
-      import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-      import Home from "./pages/Home";
-      import Signup from "./pages/Signup";
-      import Login from "./pages/Login";
+import Home from "./pages/Home";
+import Signup from "./pages/Signup";
+import Login from "./pages/Login";
+import NGOs from "./pages/NGOs";
 
-      import WorkerDashboard from "./pages/WorkerDashboard";
-      import AdminDashboard from "./pages/AdminDashboard";
+import WorkerDashboard from "./pages/WorkerDashboard";
+import AdminDashboard from "./pages/AdminDashboard";
 
-      function App() {
-        return (
-          <BrowserRouter>
-            <Routes>
-              <Route
-    path="/signup"
-    element={<Signup />}
-  />
+function App() {
+  return (
+    <BrowserRouter>
 
-              <Route
-        path="/login"
-        element={<Login />}
-      />
+      <Routes>
 
-              <Route
-                path="/"
-                element={<Home />}
-              />
+        <Route
+          path="/"
+          element={<Home />}
+        />
 
-              <Route
-                path="/worker"
-                element={<WorkerDashboard />}
-              />
+        <Route
+          path="/login"
+          element={<Login />}
+        />
 
-              <Route
-                path="/admin"
-                element={<AdminDashboard />}
-              />
+        <Route
+          path="/signup"
+          element={<Signup />}
+        />
 
-            </Routes>
-          </BrowserRouter>
-        );
-      }
+        <Route
+          path="/ngos"
+          element={<NGOs />}
+        />
 
-      export default App;
+        <Route
+          path="/worker"
+          element={<WorkerDashboard />}
+        />
+
+        <Route
+          path="/admin"
+          element={<AdminDashboard />}
+        />
+
+      </Routes>
+
+    </BrowserRouter>
+  );
+}
+
+export default App;
